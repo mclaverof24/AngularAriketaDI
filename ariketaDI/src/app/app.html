@@ -1,11 +1,11 @@
 <div class="flex flex-col h-screen">
-  
   <app-menu [isSidebar]="false"></app-menu>
 
   <div class="flex flex-1 overflow-hidden">
-    
     <app-menu [isSidebar]="true"></app-menu>
 
-
+    <main class="flex-1 p-8 bg-white overflow-y-auto">
+      <router-outlet></router-outlet>
+    </main>
   </div>
 </div>
